@@ -4,7 +4,7 @@ Analisis performa penjualan, profitabilitas, strategi diskon, dan efisiensi peng
 
 ![Dashboard Interaktif Tableau](images/DASHBOARD_TABLEAU.PNG)
 
-> **Live Dashboard:** [Tambahkan link Tableau Public kamu di sini]
+> **Live Dashboard:** [Superstore Sales & Profitability Analysis (Tableau Public)](https://public.tableau.com/app/profile/naura.3685/viz/SuperstoreSalesProfitabilityAnalysis_17980903381870/Dashboard1)
 
 ---
 
